@@ -97,7 +97,7 @@ It explores booking trends, cancellation behavior, revenue insights, and custome
 
 ---
 
-## 📈 Key Insights
+## Key Insights
 
 * Around ~20–22% of bookings are cancelled
 * Cancellation rates are relatively consistent across years
@@ -106,7 +106,7 @@ It explores booking trends, cancellation behavior, revenue insights, and custome
 
 ---
 
-## 🚀 Conclusion
+## Conclusion
 
 This project demonstrates how SQL and Databricks can be used to perform end-to-end data analysis, from raw data exploration to dashboard creation and insight generation.
 
